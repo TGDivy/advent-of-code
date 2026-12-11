@@ -38,8 +38,8 @@ def main() -> None:
             f"Solution for day: {args.day}, part: {args.part} has not yet been implemented"
         )
 
-    print(f"Solving Advent of Code day:{args.day}-{args.part}")
+    print(f"Solving AOC {args.day}.{args.part}")
 
     challenge_input = get_aoc_challenge_input(args.day, aoc_cookie)
 
-    print(solver(challenge_input))
+    print(f"Solution --> {solver(challenge_input)}")
